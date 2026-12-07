@@ -1,20 +1,20 @@
-# Ondara Everforest Light for Omarchy
+# Ondara Mossbank Light for Omarchy
 
-The **Everforest Light** theme from [Ondara](https://github.com/tmac2k/ondara-gnome)
+[Ondara](https://github.com/tmac2k/ondara-gnome)'s take on **Everforest Light**
 (light), with its wallpapers, for [Omarchy](https://omarchy.org).
 
-![Ondara Everforest Light](backgrounds/0-0_5-forest-meadow.jpg)
+![Ondara Mossbank Light](backgrounds/0-0_5-forest-meadow.jpg)
 
 ## Install
 
 ```sh
-omarchy theme install https://github.com/tmac2k/omarchy-ondara-everforest-light-theme
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-mossbank-light-theme
 ```
 
 That installs the theme and switches to it. Switch back to it any time with:
 
 ```sh
-omarchy theme set ondara-everforest-light
+omarchy theme set ondara-mossbank-light
 ```
 
 **Super + Ctrl + Space** steps through its wallpapers, and
@@ -26,5 +26,5 @@ Want all 33 Ondara themes? See
 ## License
 
 GPL-2.0-or-later. Built from
-[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.5.0,
+[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.6.0,
 which credits the authors of the palettes it adapts.
